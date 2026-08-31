@@ -1,0 +1,86 @@
+# Generated locale file for the platformBilling plugin.
+# Copyright (c) 2026 Bugles (shaoyinzi654-source)
+# Distributed under the GNU GPL v3. For full terms see the file LICENSE.
+msgid ""
+msgstr ""
+"Project-Id-Version: platformBilling 1.0.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "plugins.generic.platformBilling.displayName"
+msgstr "Platform Billing (Pay Per Article)"
+
+msgid "plugins.generic.platformBilling.description"
+msgstr "Overage orders for extra articles, with payment confirmation."
+
+msgid "plugins.generic.platformBilling.manager.settings.description"
+msgstr "<p>Configure platform billing.</p>"
+
+msgid "plugins.generic.platformBilling.manager.settings.price_per_article"
+msgstr "Price per article"
+
+msgid "plugins.generic.platformBilling.manager.settings.currency"
+msgstr "Currency code"
+
+msgid "plugins.generic.platformBilling.manager.settings.payment_secret"
+msgstr "Webhook shared secret"
+
+msgid "plugins.generic.platformBilling.manager.settings.payment_info"
+msgstr "Payment instructions shown to managers (bank account etc.)"
+
+msgid "plugins.generic.platformBilling.ui.title"
+msgstr "Articles & billing"
+
+msgid "plugins.generic.platformBilling.ui.usage"
+msgstr "Published {used} of {quota} quota articles"
+
+msgid "plugins.generic.platformBilling.ui.buyTitle"
+msgstr "Buy more article quota"
+
+msgid "plugins.generic.platformBilling.ui.buyLabel"
+msgstr "Articles:"
+
+msgid "plugins.generic.platformBilling.ui.createOrder"
+msgstr "Create order"
+
+msgid "plugins.generic.platformBilling.ui.price"
+msgstr "Unit price: {currency} {price} per article"
+
+msgid "plugins.generic.platformBilling.ui.orders"
+msgstr "My orders"
+
+msgid "plugins.generic.platformBilling.ui.articles"
+msgstr "Articles"
+
+msgid "plugins.generic.platformBilling.ui.amount"
+msgstr "Amount"
+
+msgid "plugins.generic.platformBilling.ui.status"
+msgstr "Status"
+
+msgid "plugins.generic.platformBilling.ui.date"
+msgstr "Created"
+
+msgid "plugins.generic.platformBilling.ui.noOrders"
+msgstr "No orders yet."
+
+msgid "plugins.generic.platformBilling.ui.quotaLink"
+msgstr "View quota usage"
+
+msgid "plugins.generic.platformBilling.ui.back"
+msgstr "Back to journal"
+
+msgid "plugins.generic.platformBilling.ui.errorCsrf"
+msgstr "Session expired — please try again."
+
+msgid "plugins.generic.platformBilling.ui.adminTitle"
+msgstr "Platform orders"
+
+msgid "plugins.generic.platformBilling.ui.journal"
+msgstr "Journal"
+
+msgid "plugins.generic.platformBilling.ui.markPaid"
+msgstr "Mark paid"
